@@ -1,0 +1,16 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "应用入口模块",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "basic": "file:../common/basic",
+    "home": "file:../features/home",
+    "course": "file:../features/course",
+    "study": "file:../features/study",
+    "profile": "file:../features/profile"
+  }
+}
+

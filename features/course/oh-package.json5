@@ -1,0 +1,11 @@
+{
+  "name": "course",
+  "version": "1.0.0",
+  "description": "课程功能模块",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "basic": "file:../../common/basic"
+  }
+}

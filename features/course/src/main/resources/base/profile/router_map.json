@@ -1,0 +1,9 @@
+{
+  "routerMap": [
+    {
+      "name": "CoursePage",
+      "pageSourceFile": "src/main/ets/pages/CoursePage.ets",
+      "buildFunction": "CoursePageBuilder"
+    }
+  ]
+}

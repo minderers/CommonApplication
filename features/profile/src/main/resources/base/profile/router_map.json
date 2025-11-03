@@ -1,0 +1,9 @@
+{
+  "routerMap": [
+    {
+      "name": "ProfilePage",
+      "pageSourceFile": "src/main/ets/pages/ProfilePage.ets",
+      "buildFunction": "ProfilePageBuilder"
+    }
+  ]
+}

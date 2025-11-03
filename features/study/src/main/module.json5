@@ -1,0 +1,13 @@
+{
+  "module": {
+    "name": "study",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet",
+      "2in1"
+    ],
+    "installationFree": true,
+    "routerMap": "$profile:router_map"
+  }
+}
