@@ -10,10 +10,10 @@
     "utility",
     "your-keywords"
   ],
-  "repository": "https://github.com/your_username/your_repo.git",
-  "homepage": "https://github.com/your_username/your_repo",
+  "repository": "https://github.com/minderers/CommonApplication.git",
+  "homepage": "https://github.com/minderers/CommonApplication",
   "bugs": {
-    "url": "https://github.com/your_username/your_repo/issues",
+    "url": "https://github.com/minderers/CommonApplication/issues",
     "email": "2210151384@qq.com"
   },
   "engines": {
