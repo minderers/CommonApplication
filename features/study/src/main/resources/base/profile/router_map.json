@@ -1,0 +1,9 @@
+{
+  "routerMap": [
+    {
+      "name": "StudyPage",
+      "pageSourceFile": "src/main/ets/pages/StudyPage.ets",
+      "buildFunction": "StudyPageBuilder"
+    }
+  ]
+}
